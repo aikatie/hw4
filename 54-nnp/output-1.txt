@@ -1,0 +1,6 @@
+Epoch 0 — Loss: 14618.673828
+Epoch 1 — Loss: 5553.931641
+Epoch 2 — Loss: 3685.068359
+Epoch 3 — Loss: 2675.239746
+Epoch 4 — Loss: 2155.451172
+Trained model in 89 seconds

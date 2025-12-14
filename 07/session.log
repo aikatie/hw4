@@ -1,0 +1,9 @@
+Script started on Fri Dec  5 21:16:08 2025
+]0;rburtson@:~/372_nbody[?1034h[rburtson@r2v00 372_nbody]$ exitscript session.logexit[K[21@srun ./nbody > output.txt
+srun: error: r2v00: task 0: Exited with exit code 209
+]0;rburtson@:~/372_nbody[rburtson@r2v00 372_nbody]$ cat otu  utput.txt
+This took a total time of 1.550000 seconds
+]0;rburtson@:~/372_nbody[rburtson@r2v00 372_nbody]$ exit
+exit
+
+Script done on Fri Dec  5 21:16:21 2025
